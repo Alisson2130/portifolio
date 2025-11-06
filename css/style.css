@@ -1,0 +1,117 @@
+:root {
+    --header-h: 60px
+}
+
+html,
+body {
+    height: 100%;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    min-height: 100vh;
+    margin: 0;
+    overflow-x: hidden;
+    background: aliceblue;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    min-height: 100vh;
+    padding-top: var(--header-h);
+}
+
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: var(--header-h);
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 30px;
+    background: #2A7B9B;
+    background: linear-gradient(90deg, rgba(42, 123, 155, 1) 0%, rgba(193, 87, 199, 1) 50%, rgba(237, 83, 129, 1) 100%);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, .2);
+}
+.header img{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+
+.main {
+    display: flex;
+    align-items: stretch;
+}
+
+.navbar {
+    flex: 0 100px;
+    width: 100px;
+    position: sticky;
+    top: var(--header-h);
+    height: calc(100vh - var (-- header-h));
+    overflow: auto;
+    background: linear-gradient 180deg, rgb(0, 0, 0)0%, rgba(193, 87, 199, 100%, rgb(0, 0, 0) 100%);
+    border-right: 1px solid rgba(0, 0, 0, .1);
+}
+
+.navbar a {
+    display: flex;
+    padding: 12px 14px;
+    color: white;
+    text-decoration: none;
+    transition: background .3s;
+}
+
+.navbar a:hover, .navbar a:focus-visible {
+    background-color: #2A7B9B;
+    outline: 2px solid transparent;
+}
+
+    .workFlow {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        flex: 1;
+        min-width: 0;
+    }
+
+    .content {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        max-width: 500px;
+        padding: 40px;
+        margin: 40px auto;
+        background-color: #2A7B9B;
+        border: 2px solid aqua;
+        border-radius: 8px;
+    }
+
+    .galery {
+     width: 90%;
+     margin: 25px 5px 5px;
+     padding-bottom: 10px;
+     background-color: #2A7B9B;
+     border: 2px solid azure;
+     border-radius: 8px ;
+     box-shadow: 1px 4px 21px rgba(rgb(211, 209, 209), rgb(255rgb(241, 241, 241)5, 255), rgb(255, 255, 255), alpha);
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+    }
+    .image-cards{
+        display: grid;
+        grid-template-columns: ;
+    }
